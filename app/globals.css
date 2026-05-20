@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+/* Design tokens for CMU Sport Buddy */
+@theme {
+  --color-primary: #10b981;        /* emerald-500 — energetic sport green */
+  --color-primary-dark: #059669;   /* emerald-600 — hover state */
+  --color-primary-light: #d1fae5;  /* emerald-100 — subtle bg */
+  --color-accent: #3b82f6;         /* blue-500 — secondary accent */
+  --color-bg-main: #f0fdf4;        /* green-50 — main background */
+  --color-bg-card: #ffffff;        /* white card */
+  --color-text-main: #111827;      /* gray-900 */
+  --color-text-muted: #6b7280;     /* gray-500 */
+}
+
+body {
+  background-color: var(--color-bg-main);
+  color: var(--color-text-main);
+  font-family: Arial, Helvetica, sans-serif;
+}
